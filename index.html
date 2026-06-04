@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tetris Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="game-wrapper">
+            <div class="sidebar">
+                <h1>TETRIS</h1>
+                <div class="score-box">
+                    <div class="score-label">Score</div>
+                    <div class="score-value" id="score">0</div>
+                </div>
+                <div class="score-box">
+                    <div class="score-label">Lines</div>
+                    <div class="score-value" id="lines">0</div>
+                </div>
+                <div class="score-box">
+                    <div class="score-label">Level</div>
+                    <div class="score-value" id="level">1</div>
+                </div>
+                <div class="next-box">
+                    <div class="score-label">Next</div>
+                    <canvas id="nextCanvas" width="100" height="100"></canvas>
+                </div>
+                <div class="controls">
+                    <button id="startBtn" class="btn btn-start">START</button>
+                    <button id="pauseBtn" class="btn btn-pause" disabled>PAUSE</button>
+                </div>
+                <div class="instructions">
+                    <p><strong>Controls:</strong></p>
+                    <p>← → Move</p>
+                    <p>↑ Rotate</p>
+                    <p>↓ Drop</p>
+                    <p>Space: Pause</p>
+                </div>
+            </div>
+            <canvas id="gameCanvas" width="300" height="600"></canvas>
+        </div>
+    </div>
+
+    <script src="tetris.js"></script>
+</body>
+</html>
